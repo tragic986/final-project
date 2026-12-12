@@ -1,0 +1,707 @@
+
+/* =================================
+   PEAK FITNESS - MAIN STYLESHEET
+   ================================= */
+
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #111111;
+    color: #F5F0E8;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header and navigation */
+header {
+    background-color: #080808;
+    padding: 25px 6%;
+    border-bottom: 1px solid #B89B5E;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #C5A45D;
+}
+
+.tagline {
+    color: #C5A45D;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #C5A45D;
+}
+
+/* Hero section */
+.hero {
+    position: relative;
+    min-height: 600px;
+    display: grid;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.45;
+}
+
+.hero-image figcaption {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 0.75rem;
+    text-shadow: 1px 1px 4px black;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    padding: 80px 8%;
+}
+
+.hero-label,
+.section-label {
+    color: #C5A45D;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.1;
+    margin: 20px 0;
+    text-shadow: 2px 2px 8px black;
+}
+
+.hero-content > p:not(.hero-label) {
+    max-width: 580px;
+    margin-bottom: 30px;
+    color: #E0DCD4;
+}
+
+.button {
+    display: inline-block;
+    background-color: #C5A45D;
+    color: #111111;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #E0C47E;
+}
+
+/* General section styling */
+section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.testimonial-section h2 {
+    font-size: 2rem;
+    margin-top: 8px;
+    color: #F5F0E8;
+}
+
+.about-content {
+    max-width: 850px;
+}
+
+.about-content h3 {
+    color: #C5A45D;
+    margin-bottom: 12px;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+    color: #D1CCC3;
+}
+
+/* Amenities */
+.amenities-section {
+    background-color: #1C1C1C;
+}
+
+.amenities-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding-left: 25px;
+}
+
+.amenities-list li::marker,
+.programs-list li::marker {
+    color: #C5A45D;
+}
+
+/* Programs */
+.programs-list {
+    padding-left: 25px;
+}
+
+.programs-list li {
+    padding: 8px 0;
+}
+
+/* Fitness terminology */
+.fitness-terms {
+    background-color: #1C1C1C;
+}
+
+.fitness-terms dt {
+    color: #C5A45D;
+    font-weight: 700;
+    margin-top: 18px;
+}
+
+.fitness-terms dd {
+    color: #D1CCC3;
+    margin-left: 15px;
+}
+
+/* Trainers */
+.trainers-section {
+    text-align: center;
+}
+
+.trainer-image {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.trainer-image img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+.trainers-section > p {
+    max-width: 700px;
+    margin: auto;
+    color: #D1CCC3;
+}
+
+/* Operating hours table */
+.hours-section {
+    background-color: #1C1C1C;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 15px;
+    border-bottom: 1px solid #555555;
+    text-align: left;
+}
+
+.hours-table thead {
+    background-color: #C5A45D;
+    color: #111111;
+}
+
+/* Member testimonial */
+.testimonial-section {
+    background-color: #222222;
+    text-align: center;
+}
+
+.testimonial-section blockquote {
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #E0DCD4;
+}
+
+.testimonial-author {
+    color: #C5A45D;
+    font-weight: 700;
+}
+
+/* Visit and contact section */
+.visit-section address {
+    font-style: normal;
+    margin-bottom: 25px;
+}
+
+.visit-section address p {
+    margin-bottom: 10px;
+}
+
+.visit-section a {
+    color: #C5A45D;
+}
+
+.map-container {
+    width: 100%;
+    height: 350px;
+    margin: 25px 0;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Image credits */
+.image-credits {
+    background-color: #1C1C1C;
+    font-size: 0.8rem;
+    color: #BDB6AA;
+}
+
+/* Footer */
+footer {
+    background-color: #080808;
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #B89B5E;
+    color: #BDB6AA;
+    font-size: 0.85rem;
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+    .header-container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .amenities-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hours-table th,
+    .hours-table td {
+        padding: 10px 6px;
+        font-size: 0.85rem;
+    }
+}
+
+
+/* =================================
+   MEMBERSHIP REGISTRATION PAGE
+   ================================= */
+
+/* Registration introduction */
+.registration-hero {
+    background-color: #1C1C1C;
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.registration-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 15px 0;
+    color: #F5F0E8;
+}
+
+.registration-hero p:not(.section-label) {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #D1CCC3;
+}
+
+/* Registration form container */
+.registration-section {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Form groups */
+#registration-form fieldset {
+    border: 1px solid #8F7542;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+#registration-form legend {
+    color: #C5A45D;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 0 10px;
+}
+
+#registration-form label,
+.form-question {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #F5F0E8;
+}
+
+/* Form input fields */
+#registration-form input:not([type="radio"]):not([type="checkbox"]),
+#registration-form select,
+#registration-form textarea {
+    width: 100%;
+    padding: 14px;
+    background-color: #222222;
+    color: #F5F0E8;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+#registration-form input:focus,
+#registration-form select:focus,
+#registration-form textarea:focus {
+    outline: 2px solid #C5A45D;
+    border-color: #C5A45D;
+}
+
+#registration-form textarea {
+    resize: vertical;
+}
+
+/* Radio buttons and checkbox */
+#registration-form .radio-option,
+#registration-form .checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+#registration-form .radio-option label,
+#registration-form .checkbox-option label {
+    margin: 0;
+    font-weight: 400;
+}
+
+#registration-form input[type="radio"],
+#registration-form input[type="checkbox"] {
+    accent-color: #C5A45D;
+    width: 18px;
+    height: 18px;
+}
+
+/* Form message area */
+#form-message {
+    margin: 20px 0;
+    font-weight: 600;
+    color: #C5A45D;
+}
+
+#form-message.error {
+    color: tomato;
+}
+
+#form-message.success {
+    color: #7ED6A5;
+}
+
+/* Membership comparison */
+.membership-plans {
+    background-color: #1C1C1C;
+}
+
+.membership-table {
+    font-size: 0.9rem;
+}
+
+.membership-table tbody tr:nth-child(even) {
+    background-color: #292929;
+}
+
+/* Registration page image */
+.membership-image-section {
+    text-align: center;
+}
+
+.membership-image-section figure {
+    max-width: 850px;
+    margin: auto;
+}
+
+.membership-image-section img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.membership-image-section figcaption {
+    margin-top: 12px;
+    color: #C5A45D;
+}
+
+/* Responsive registration layout */
+@media (max-width: 600px) {
+    .registration-hero {
+        padding: 50px 6%;
+    }
+
+    #registration-form fieldset {
+        padding: 15px;
+    }
+
+    .membership-table {
+        font-size: 0.75rem;
+    }
+
+    .membership-table th,
+    .membership-table td {
+        padding: 8px 5px;
+    }
+}
+
+
+/* =================================
+   PEAK FITNESS EXPERIENCE PAGE
+   ================================= */
+
+.experience-hero {
+    background-color: #1C1C1C;
+    text-align: center;
+    padding: 80px 8%;
+}
+
+.experience-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 15px 0;
+}
+
+.experience-hero p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #D1CCC3;
+}
+
+/* Slideshow layout */
+.slideshow-section {
+    text-align: center;
+}
+
+.slideshow {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #1C1C1C;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.slide figcaption {
+    padding: 25px;
+}
+
+.slide figcaption h3 {
+    color: #C5A45D;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.slide figcaption p {
+    color: #D1CCC3;
+}
+
+/* Slideshow buttons */
+.slideshow-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.slideshow-controls button {
+    background-color: #C5A45D;
+    color: #111111;
+    border: none;
+    padding: 12px 25px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.slideshow-controls button:hover {
+    background-color: #E0C47E;
+}
+
+#slide-counter {
+    color: #C5A45D;
+    font-weight: 700;
+}
+
+/* Wellness information */
+.wellness-section {
+    background-color: #1C1C1C;
+}
+
+.wellness-section article {
+    border-left: 3px solid #C5A45D;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+.wellness-section article h3 {
+    color: #C5A45D;
+    margin-bottom: 8px;
+}
+
+.wellness-section article p {
+    color: #D1CCC3;
+}
+
+/* Mobile slideshow */
+@media (max-width: 600px) {
+    .experience-hero {
+        padding: 50px 6%;
+    }
+
+    .slide img {
+        height: 260px;
+    }
+
+    .slideshow-controls {
+        gap: 12px;
+    }
+
+    .slideshow-controls button {
+        padding: 10px 15px;
+    }
+}
+
+
+/* Registration validation error messages */
+.field-error {
+    display: block;
+    color: tomato;
+    font-size: 0.85rem;
+    margin-top: 6px;
+    font-weight: 600;
+}
+
+#registration-form input:invalid:focus,
+#registration-form select:invalid:focus,
+#registration-form textarea:invalid:focus {
+    border-color: tomato;
+}
+
+/* Success and error messages */
+#form-message.success {
+    color: #7ED6A5;
+    background-color: #183528;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+#form-message.error {
+    color: tomato;
+    background-color: #351D1D;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+

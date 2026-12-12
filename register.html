@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Membership | Peak Fitness</title>
+
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External stylesheet and JavaScript -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website header and navigation -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                PEAK <span>FITNESS</span>
+            </a>
+
+            <p class="tagline">Elevate Your Potential.</p>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="register.html" class="active">Membership</a></li>
+                    <li><a href="creativity.html">Experience</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Registration page introduction -->
+        <section class="registration-hero">
+            <p class="section-label">YOUR JOURNEY STARTS HERE</p>
+            <h1>Become a Peak Member</h1>
+            <p>
+                Invest in yourself. Find the membership that fits
+                your lifestyle and take the next step toward your goals.
+            </p>
+        </section>
+
+        <!-- Membership registration form -->
+        <section class="registration-section">
+
+            <div class="section-heading">
+                <p class="section-label">JOIN OUR COMMUNITY</p>
+                <h2>Membership Application</h2>
+            </div>
+
+            <!-- Form fields are grouped into personal and membership details -->
+            <form id="registration-form" novalidate>
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName"
+                           placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="example@email.com" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number" required>
+
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age"
+                           placeholder="Enter your age" min="16" max="100" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Membership Details</legend>
+
+                    <label for="membership">Choose Your Membership</label>
+                    <select id="membership" name="membership" required>
+                        <option value="">Select a membership plan</option>
+                        <option value="Basic">Basic - $49.99/month</option>
+                        <option value="Premium">Premium - $99.99/month</option>
+                        <option value="Student">Student - $39.99/month</option>
+                        <option value="Family">Family - $149.99/month</option>
+                    </select>
+
+                    <label for="startDate">Preferred Start Date</label>
+                    <input type="date" id="startDate" name="startDate" required>
+
+                    <p class="form-question">Preferred Workout Time</p>
+
+                    <div class="radio-option">
+                        <input type="radio" id="morning" name="workoutTime" value="Morning" required>
+                        <label for="morning">Morning</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="afternoon" name="workoutTime" value="Afternoon">
+                        <label for="afternoon">Afternoon</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="evening" name="workoutTime" value="Evening">
+                        <label for="evening">Evening</label>
+                    </div>
+
+                    <label for="goals">Fitness Goals</label>
+                    <textarea id="goals" name="goals" rows="5"
+                              placeholder="Tell us what you want to achieve..."
+                              required></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Terms and Conditions</legend>
+
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">
+                            I agree to the membership terms and conditions.
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div id="form-message" role="status" aria-live="polite"></div>
+
+                <button type="submit" class="button">
+                    Join Peak Fitness
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Membership plan comparison table -->
+        <section class="membership-plans">
+
+            <div class="section-heading">
+                <p class="section-label">CHOOSE YOUR EXPERIENCE</p>
+                <h2>Membership Plans</h2>
+            </div>
+
+            <table class="hours-table membership-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Plan</th>
+                        <th scope="col">Monthly Price</th>
+                        <th scope="col">What's Included</th>
+                        <th scope="col">Cancellation</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Basic</th>
+                        <td>$49.99</td>
+                        <td>Gym floor and standard equipment</td>
+                        <td>30 days notice</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Premium</th>
+                        <td>$99.99</td>
+                        <td>Gym, spa, classes, and recovery areas</td>
+                        <td>30 days notice</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Student</th>
+                        <td>$39.99</td>
+                        <td>Gym access with student ID</td>
+                        <td>30 days notice</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Family</th>
+                        <td>$149.99</td>
+                        <td>Family gym access for up to four members</td>
+                        <td>30 days notice</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <!-- Image and image credit -->
+        <section class="membership-image-section">
+            <figure>
+                <img src="images/gym-floor.jpg"
+                     alt="Modern Peak Fitness workout floor with premium equipment">
+                <figcaption>
+                    Train in a premium environment designed for your success.
+                </figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer>
+        <p>&copy; 2026 Peak Fitness. All Rights Reserved.</p>
+        <p>Queens, New York</p>
+    </footer>
+
+</body>
+</html>
